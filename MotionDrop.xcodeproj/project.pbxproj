@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1872A0EB7CDDF68A2AC97509 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37AF6DCDB3A6C13ACCD22D80 /* AppDelegate.swift */; };
+		2DE2314178DCA65B2BC41D6F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DFFC42DD69E59BA2DD8F547 /* ContentView.swift */; };
+		490434D499587C58DA6D93D6 /* WallpaperItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E69BC4D1DF93C913A02525F /* WallpaperItem.swift */; };
+		53B858BB03DF38C51F8D6B61 /* MotionDropApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD44825D72C20B82785A24D /* MotionDropApp.swift */; };
+		55C1C6C8C5315C8DA1A17EB3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20AD66113EF75B775DFD7857 /* Assets.xcassets */; };
+		80100D7DAD756C693B13B032 /* URLImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7017D7E54CD31D1D03B0628 /* URLImportSheet.swift */; };
+		A6F8FCED31830DCB209B7BF4 /* VideoPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69A28A4B5FA2D86B23A43B04 /* VideoPreviewView.swift */; };
+		A7C8800DE86FF699E55C3C0C /* WallpaperManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E00DD9995EED9C399D706ED /* WallpaperManager.swift */; };
+		ABF83B3B803D1117B7BA628A /* ThumbnailCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D57858DA37C300086EC122B /* ThumbnailCache.swift */; };
+		ACE50B40CFEF7B1FA3F24212 /* DesktopWallpaperController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059C3182759EE4A3DCD13E69 /* DesktopWallpaperController.swift */; };
+		BB894DE707783E30B872B162 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0250B7138E183CB07D541E1 /* SettingsView.swift */; };
+		C0C3D806DC28FBA5C1A50170 /* WallpaperRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB87305ECF13107D6A345F82 /* WallpaperRow.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		059C3182759EE4A3DCD13E69 /* DesktopWallpaperController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopWallpaperController.swift; sourceTree = "<group>"; };
+		1E00DD9995EED9C399D706ED /* WallpaperManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperManager.swift; sourceTree = "<group>"; };
+		20AD66113EF75B775DFD7857 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		37AF6DCDB3A6C13ACCD22D80 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3D57858DA37C300086EC122B /* ThumbnailCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailCache.swift; sourceTree = "<group>"; };
+		3DFFC42DD69E59BA2DD8F547 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		69A28A4B5FA2D86B23A43B04 /* VideoPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPreviewView.swift; sourceTree = "<group>"; };
+		6E69BC4D1DF93C913A02525F /* WallpaperItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperItem.swift; sourceTree = "<group>"; };
+		74A4A63E4ABB87AA25355EAE /* MotionDrop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MotionDrop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8406FCFD2929E45AF3A902F7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ABD44825D72C20B82785A24D /* MotionDropApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionDropApp.swift; sourceTree = "<group>"; };
+		B0250B7138E183CB07D541E1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB87305ECF13107D6A345F82 /* WallpaperRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperRow.swift; sourceTree = "<group>"; };
+		C7017D7E54CD31D1D03B0628 /* URLImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLImportSheet.swift; sourceTree = "<group>"; };
+		F22B770DF7AC19A3624D1AA2 /* MotionDrop.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MotionDrop.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4CD28F773994BC6EA4D453D5 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				059C3182759EE4A3DCD13E69 /* DesktopWallpaperController.swift */,
+				3D57858DA37C300086EC122B /* ThumbnailCache.swift */,
+				1E00DD9995EED9C399D706ED /* WallpaperManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		A1C418FF029C0070520DFF9A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6E69BC4D1DF93C913A02525F /* WallpaperItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A9C84FAC69C4BFF446AFF59C /* MotionDrop */ = {
+			isa = PBXGroup;
+			children = (
+				B38E67D12053A2736FBF08EB /* App */,
+				4CD28F773994BC6EA4D453D5 /* Managers */,
+				A1C418FF029C0070520DFF9A /* Models */,
+				C7D8846262893C17594A277A /* Views */,
+				20AD66113EF75B775DFD7857 /* Assets.xcassets */,
+				8406FCFD2929E45AF3A902F7 /* Info.plist */,
+				F22B770DF7AC19A3624D1AA2 /* MotionDrop.entitlements */,
+			);
+			path = MotionDrop;
+			sourceTree = "<group>";
+		};
+		B38E67D12053A2736FBF08EB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				37AF6DCDB3A6C13ACCD22D80 /* AppDelegate.swift */,
+				ABD44825D72C20B82785A24D /* MotionDropApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BBD9291951B421DA6463F005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74A4A63E4ABB87AA25355EAE /* MotionDrop.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C7D8846262893C17594A277A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3DFFC42DD69E59BA2DD8F547 /* ContentView.swift */,
+				B0250B7138E183CB07D541E1 /* SettingsView.swift */,
+				C7017D7E54CD31D1D03B0628 /* URLImportSheet.swift */,
+				69A28A4B5FA2D86B23A43B04 /* VideoPreviewView.swift */,
+				BB87305ECF13107D6A345F82 /* WallpaperRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CC082366D8CECC0A8A0E8C88 = {
+			isa = PBXGroup;
+			children = (
+				A9C84FAC69C4BFF446AFF59C /* MotionDrop */,
+				BBD9291951B421DA6463F005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E0BECF0B5A22DE09ECF80CE /* MotionDrop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE1AD6F62E14C9F355A69594 /* Build configuration list for PBXNativeTarget "MotionDrop" */;
+			buildPhases = (
+				2ADE987A98C8B8AF7AC9834D /* Sources */,
+				9323D3F152F60C61711A42BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MotionDrop;
+			packageProductDependencies = (
+			);
+			productName = MotionDrop;
+			productReference = 74A4A63E4ABB87AA25355EAE /* MotionDrop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		91C048249683A14FC126B97C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = FE2481F9341270571E98FF53 /* Build configuration list for PBXProject "MotionDrop" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CC082366D8CECC0A8A0E8C88;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BBD9291951B421DA6463F005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E0BECF0B5A22DE09ECF80CE /* MotionDrop */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9323D3F152F60C61711A42BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55C1C6C8C5315C8DA1A17EB3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2ADE987A98C8B8AF7AC9834D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1872A0EB7CDDF68A2AC97509 /* AppDelegate.swift in Sources */,
+				2DE2314178DCA65B2BC41D6F /* ContentView.swift in Sources */,
+				ACE50B40CFEF7B1FA3F24212 /* DesktopWallpaperController.swift in Sources */,
+				53B858BB03DF38C51F8D6B61 /* MotionDropApp.swift in Sources */,
+				BB894DE707783E30B872B162 /* SettingsView.swift in Sources */,
+				ABF83B3B803D1117B7BA628A /* ThumbnailCache.swift in Sources */,
+				80100D7DAD756C693B13B032 /* URLImportSheet.swift in Sources */,
+				A6F8FCED31830DCB209B7BF4 /* VideoPreviewView.swift in Sources */,
+				490434D499587C58DA6D93D6 /* WallpaperItem.swift in Sources */,
+				A7C8800DE86FF699E55C3C0C /* WallpaperManager.swift in Sources */,
+				C0C3D806DC28FBA5C1A50170 /* WallpaperRow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0934C2BA3AD39FE5DB3AF1E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		BFA625E82F38DE4BBE2E57AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = MotionDrop/MotionDrop.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MotionDrop/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motiondrop.app;
+				PRODUCT_NAME = MotionDrop;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CA6B029379AEF33F8BBF6C72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		DC8E5FF8C33576CA1D417466 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = MotionDrop/MotionDrop.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MotionDrop/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motiondrop.app;
+				PRODUCT_NAME = MotionDrop;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EE1AD6F62E14C9F355A69594 /* Build configuration list for PBXNativeTarget "MotionDrop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFA625E82F38DE4BBE2E57AC /* Debug */,
+				DC8E5FF8C33576CA1D417466 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE2481F9341270571E98FF53 /* Build configuration list for PBXProject "MotionDrop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0934C2BA3AD39FE5DB3AF1E1 /* Debug */,
+				CA6B029379AEF33F8BBF6C72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 91C048249683A14FC126B97C /* Project object */;
+}
